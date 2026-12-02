@@ -67,11 +67,11 @@
 	},
 	"devDependencies": {
 		"@effected/plugin": "catalog:effected",
-		"@okfit/plugin": "^0.6.1",
-		"@savvy-web/silk": "^5.1.12",
-		"@types/node": "catalog:effected:build",
-		"@vitest-agent/plugin": "^6.2.3",
-		"typescript": "catalog:effected:build"
+		"@okfit/plugin": "catalog:okfit",
+		"@savvy-web/silk": "catalog:silk",
+		"@types/node": "catalog:effected",
+		"@vitest-agent/plugin": "catalog:vitest-agent",
+		"typescript": "catalog:effected"
 	},
 	"engines": {
 		"node": ">=24.11.0"
